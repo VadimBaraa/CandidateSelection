@@ -1,0 +1,23 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+
+# User Secrets - This is important!
+secrets.json
+*.secrets.json
+
+# Rider specific
+.idea/
+
+# Environment-specific settings that may contain secrets
+appsettings.Development.json
